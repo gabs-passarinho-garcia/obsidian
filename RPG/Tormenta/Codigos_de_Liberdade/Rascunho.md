@@ -227,15 +227,15 @@ graph TD
 
 **Servos e dicas (falas originais):**
 
-|Servo|Fala|Onde está o item|Sugestão de loot|
-|---|---|---|---|
-|**Sargento Norton** (guarda do portão)|_"Ah, aventureiros, se estiverem procurando algo útil, ouvi dizer que os arcanistas às vezes deixam pergaminhos poderosos no salão principal. Talvez estejam no pedestal ao lado do trono."_|Pedestal do trono|2 Pergaminhos de Bola de Fogo|
-|**Chef Micro** (cozinheiro)|_"Se eu fosse vocês, daria uma olhada na despensa. Pode parecer só comida, mas tenho certeza de que há algumas garrafas diferentes por lá."_|Despensa|4 Essências de Mana|
-|**William Dows** (camareiro)|_"Enquanto limpava os aposentos reais, notei uma pequena caixa lacrada no armário. Talvez tenha algo valioso, se souberem como abri-la."_|Caixa lacrada (Ladinagem CD 15 ou força bruta)|7 Bálsamos Restauradores|
-|**Alfred Cortana** (mordomo)|_"Na biblioteca do castelo, há sempre algo interessante deixado para trás por estudiosos. Olhem entre os livros, talvez encontrem algo que possa ajudar."_|Biblioteca|3 Poções de Curar Ferimentos|
-|**Miss Officia** (secretária real)|_"Ah, os pergaminhos? Bem, sei que o Rei pediu para guardar alguns em seu escritório, mas eles podem ter caído na confusão recente."_|Escritório (papéis caídos)|1 Pergaminho de Bola de Fogo|
-|**Sir Bingus** (diplomata)|_"Na última vez que passei pelo salão de guerra, vi um brilho estranho vindo de um baú pequeno perto do mapa estratégico. Pode valer a pena dar uma olhada."_|Baú reluzente no salão de guerra|2 Poções de Curar Ferimentos|
-|**Joe Clenny** (faxineiro)|_"Enquanto limpava o porão, encontrei um baú velho coberto de poeira. Não sei o que tem dentro, mas parecia importante."_|Baú poeirento no porão|3 Essências de Mana|
+| Servo                                  | Fala                                                                                                                                                                                         | Onde está o item                               | Sugestão de loot              |
+| -------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------- | ----------------------------- |
+| **Sargento Norton** (guarda do portão) | _"Ah, aventureiros, se estiverem procurando algo útil, ouvi dizer que os arcanistas às vezes deixam pergaminhos poderosos no salão principal. Talvez estejam no pedestal ao lado do trono."_ | Pedestal do trono                              | 2 Pergaminhos de Bola de Fogo |
+| **Chef Micro** (cozinheiro)            | _"Se eu fosse vocês, daria uma olhada na despensa. Pode parecer só comida, mas tenho certeza de que há algumas garrafas diferentes por lá."_                                                 | Despensa                                       | 4 Essências de Mana           |
+| **William Dows** (camareiro)           | _"Enquanto limpava os aposentos reais, notei uma pequena caixa lacrada no armário. Talvez tenha algo valioso, se souberem como abri-la."_                                                    | Caixa lacrada (Ladinagem CD 15 ou força bruta) | 7 Bálsamos Restauradores      |
+| **Alfred Cortana** (mordomo)           | _"Na biblioteca do castelo, há sempre algo interessante deixado para trás por estudiosos. Olhem entre os livros, talvez encontrem algo que possa ajudar."_                                   | Biblioteca                                     | 3 Poções de Curar Ferimentos  |
+| **Miss Officia** (secretária real)     | _"Ah, os pergaminhos? Bem, sei que o Rei pediu para guardar alguns em seu escritório, mas eles podem ter caído na confusão recente."_                                                        | Escritório (papéis caídos)                     | 1 Pergaminho de Bola de Fogo  |
+| **Sir Bingus** (diplomata)             | _"Na última vez que passei pelo salão de guerra, vi um brilho estranho vindo de um baú pequeno perto do mapa estratégico. Pode valer a pena dar uma olhada."_                                | Baú reluzente no salão de guerra               | 2 Poções de Curar Ferimentos  |
+| **Joe Clenny** (faxineiro)             | _"Enquanto limpava o porão, encontrei um baú velho coberto de poeira. Não sei o que tem dentro, mas parecia importante."_                                                                    | Baú poeirento no porão                         | 3 Essências de Mana           |
 
 > [!info] Distribuição do loot O rascunho original lista os itens totais mas não diz onde cada um está. A divisão acima respeita os totais: **5 Poções de Curar Ferimentos, 7 Bálsamos Restauradores, 7 Essências de Mana, 3 Pergaminhos de Bola de Fogo**.
 
@@ -336,14 +336,14 @@ Com a missão aceita, o grupo deve **pegar a estrada em direção a Azura**.
 
 **Regra:** o grupo faz testes de investigação em locais diferentes. **Cada teste leva 30 minutos** (marque no slider `testes_azura`). **As informações servem apenas para montar o quebra-cabeça. Não encontrar nada não gera penalidade.**
 
-|Local|CD|O que descobrem|
-|---|---|---|
-|**Padaria**|15|Conversa de três moradores (veja abaixo)|
-|**Estábulo**|20|Alguém ouviu **passos desajeitados** e **uma grande revoada** na noite em que um vizinho desapareceu|
-|**Mercado**|20|Um **bêbado** viu um **grande vulto** nas ruas algumas semanas atrás|
-|**Prefeitura**|30|O prefeito revela que os últimos desaparecidos estavam **muito insatisfeitos** (obras, licenças) e sumiram dias depois. A insatisfação é **generalizada**|
-|**Biblioteca**|25|**Pelo menos metade** dos desaparecidos **não tinha dinheiro** para a licença e perderia a cidadania|
-|**Casa do desaparecido mais recente**|25|Uma **carta** (veja abaixo) e um **mímico**|
+| Local                                 | CD  | O que descobrem                                                                                                                                           |
+| ------------------------------------- | --- | --------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Padaria**                           | 15  | Conversa de três moradores (veja abaixo)                                                                                                                  |
+| **Estábulo**                          | 20  | Alguém ouviu **passos desajeitados** e **uma grande revoada** na noite em que um vizinho desapareceu                                                      |
+| **Mercado**                           | 20  | Um **bêbado** viu um **grande vulto** nas ruas algumas semanas atrás                                                                                      |
+| **Prefeitura**                        | 30  | O prefeito revela que os últimos desaparecidos estavam **muito insatisfeitos** (obras, licenças) e sumiram dias depois. A insatisfação é **generalizada** |
+| **Biblioteca**                        | 25  | **Pelo menos metade** dos desaparecidos **não tinha dinheiro** para a licença e perderia a cidadania                                                      |
+| **Casa do desaparecido mais recente** | 25  | Uma **carta** (veja abaixo) e um **mímico**                                                                                                               |
 
 **Padaria: o debate dos três moradores**
 
