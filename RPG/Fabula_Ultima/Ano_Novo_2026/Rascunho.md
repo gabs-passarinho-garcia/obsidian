@@ -9,7 +9,7 @@ sistema: Fabula Ultima
 tipo: Episodio
 relogio_pavio: 0
 relogio_estalo: 0
-joias_thanos: 6
+joias_thanos: 1
 ---
 
 # 🎆 A Virada Inevitável: Mágica de Artifício
@@ -91,6 +91,16 @@ INPUT[slider(minValue(0), maxValue(6)):relogio_estalo]
 INPUT[slider(minValue(0), maxValue(6)):joias_thanos]
 ```
 
+### ⏱️ Relógio do Mestre *(Horários Reais)*
+| Horário Limite | Onde o Grupo Precisa Estar |
+| :--- | :--- |
+| **22h30** | Saindo da **Sala 1** |
+| **23h00** | Saindo da **Sala 3** |
+| **23h15** | Entregando *(ou não)* as joias |
+| **23h20** | **Porrada (Cena 6)** |
+
+> **Se atrasar:** corte as **Aranhas** e os **Morcegos** da entrada sem dó.
+
 ---
 
 ## 🕐 Detalhamento dos Relógios, Puzzles & Regras
@@ -105,7 +115,7 @@ INPUT[slider(minValue(0), maxValue(6)):joias_thanos]
 ### 2. Sala 1 — O Loop Explosivo (*Transformação* & *Esperança*)
 - **Local:** Primeira câmara interna da caverna.
 - **Desafio:** Um monstro com ataques explosivos protege as joias **Roxa (Poder)** e **Verde (Tempo)**.
-- **Mecânica:** Sempre que o monstro é derrotado, **a sala reseta para o início da batalha**.
+- **Mecânica:** Sempre que o monstro é derrotado, **a sala reseta para o início da batalha** *(dica explícita no 1º reset: as joias voltam intactas e o Guardião repete exatamente a mesma fala/contagem regressiva)*.
 - **Solução:** Os heróis devem gastar **1 ação** para contornar o monstro e **1 ação** para pegar as duas joias. Assim que as joias são pegas, o loop é encerrado.
 
 ### 3. Sala 2 — As Torres de Hanói (*Serenidade* & *Riqueza*)
@@ -116,7 +126,8 @@ INPUT[slider(minValue(0), maxValue(6)):joias_thanos]
 
 ### 4. Sala 3 — O Preço da Coragem (*Coragem*)
 - **Local:** Câmara mais profunda da caverna.
-- **Desafio:** **Deive Leonardo** conduz um momento dramático e inspirador explicando que, para obter a **Joia Laranja (Alma)**, **cada aventureiro precisa sacrificar o que mais ama**.
+- **Desafio:** **Deive Leonardo** (*"meus lindos e minhas lindas..."*) conduz um momento dramático explicando que, para obter a **Joia Laranja (Alma)**, **cada aventureiro precisa riscar um Vínculo da ficha**.
+- **A Graça no Final:** Se o grupo vencer a sessão, **todos os Vínculos sacrificados voltam restaurados** — *o Titã sacrifica os outros, o herói se entrega, e a graça devolve.*
 
 ### 5. Orientação das Joias na Mão de Roberto / Thanos
 Quando entrega as joias ao Roberto Carlos, ele as engasta em anéis dourados em cada dedo + uma corrente no dorso da mão:
@@ -128,28 +139,32 @@ Quando entrega as joias ao Roberto Carlos, ele as engasta em anéis dourados em 
 - **Dorso da mão (corrente dourada):** Amarela (*Riqueza* / Mente)
 
 ### 6. Tabela das 6 Joias (Combate Final)
-| Joia (Ano Novo) | Cor | Verdadeira | Uso de Thanos (1 por rodada) | Uso dos Heróis (**15 PM**) | Consequência p/ o Herói |
+> **Custo para os Heróis:** ao usar uma joia roubada, o herói **paga 5 PM *e* sofre a consequência** da tabela abaixo.  
+> **Limite de Thanos:** máximo de **1 ação de joia + 1 reação de joia por rodada** *(gastar como ação consome 1 turno)*.
+
+| Joia (Ano Novo) | Cor | Verdadeira | Uso de Thanos (1 ação + 1 reação/rodada) | Uso dos Heróis (**5 PM + Consequência**) | Consequência p/ o Herói |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | **— (Anel do Roberto)** | Vermelha | **Realidade** | **Reação:** Torna o ataque de um herói inofensivo | **Reação:** Torna o ataque de Thanos inofensivo | Afetado pela ilusão; perde o próximo turno |
-| **Transformação** | Roxa | **Poder** | **Ação:** Ataque devastador que atinge todos os heróis | **Ação:** Ataque devastador (acerto automático) | Perde **15 PV** |
-| **Esperança** | Verde | **Tempo** | **Ação:** Reseta uma rodada para o início dela *(ou rerola/desfaz uma ação p/ agilizar perto da meia-noite)* | **Reação:** Força Thanos a rerrolar um sucesso ou permite rerrolar a falha de um aliado | Sente envelhecer e fica **Fraco** |
+| **Transformação** | Roxa | **Poder** | **Ação:** Carrega no início da rodada e dispara depois · `(VIG + VON) + 1` · `RA + 5` em todos os PJs | **Ação:** Ataque devastador (acerto automático) | Perde **15 PV** |
+| **Esperança** | Verde | **Tempo** | **Ação/Reação:** Rerrolagem *(sem resetar a rodada)* | **Reação:** Força Thanos a rerrolar um sucesso ou permite rerrolar a falha de um aliado | Sente envelhecer e fica **Fraco** |
 | **Serenidade** | Azul | **Espaço** | **Ação:** Ativa voo, tornando-se imune a ataques corpo a corpo | **Ação/Reação:** Liberta aliado de agarrão ou remove aliado alvo de um ataque | Movimentação prejudicada; fica **Lento** |
 | **Riqueza** | Amarela | **Mente** | **Reação:** Confunde o atacante (50% de chance de acertar um aliado) | **Ação:** Deixa Thanos confuso (**Atordoado**) | Conhecimento excessivo; herói fica **Atordoado** |
 | **Coragem** | Laranja | **Alma** | **Ação:** Lembra os heróis dos sacrifícios, deixando-os **Abalados** | **Ação:** Lembra Thanos de suas escolhas, deixando-o **Abalado** | Lembra do próprio sacrifício; fica **Abalado** |
 
 ### 7. Regras da Batalha Final: A Disputa pelas Joias
-- **Relógio do Estalo (6 segmentos):**
+- **Relógio do Estalo (6 segmentos — Recarga das Joias):**
+  - No **4A/4B**, o primeiro estalo de Roberto (apagar os pavios ou ressuscitar a vila) **descarrega temporariamente as joias**; o Relógio do Estalo representa a **recarga** até o verdadeiro estalo.
   - Avança **+1 segmento por rodada** enquanto Thanos estiver com **todas as 6 joias**.
   - **Acerto crítico do Thanos** ou **erro crítico dos heróis:** pode ser usado para avançar **1 segmento** (ou recuperar uma joia perdida).
   - **Acerto crítico dos heróis** ou **erro crítico do Thanos:** pode ser usado para **roubar uma joia** do Thanos.
 - **Disputa / Roubo de Joias (Ação de Objetivo):**
-  - **Heróis tentando roubar:** Ação de Objetivo em teste resistido de **【VIG + DES】**. Cada joia que Thanos possui concede **vantagem / bônus** a ele nesse teste (especialmente a **Joia do Poder**). Aliados podem ajudar como reação (consumindo o turno).
+  - **Heróis tentando roubar:** Ação de Objetivo em teste resistido de **【VIG + DES】**. Thanos ganha **+1 a cada 2 joias** que segura *(máximo **+3** com as 6 joias)*. Aliados podem ajudar como reação (consumindo o turno).
   - **Thanos tentando roubar (Batalha B ou após perder joia na Batalha A):** Thanos age ativamente para tomar as joias de volta com as mesmas regras. **A primeira joia que ele sempre tenta roubar é a do Poder (Roxa / Transformação)**, pois ela potencializa o ataque e os testes seguintes.
   - **Ordem de Prioridade de Thanos:** 1. Poder (Roxa) → 2. Espaço (Azul) → 3. Mente (Amarela) / Realidade (Vermelha) → 4. Tempo (Verde) e Alma (Laranja).
   - **Passar Joia:** Um herói precisa gastar **1 ação** para passar uma joia a outro aliado.
 - **O Estalo do Herói (Sacrifício):**
-  - Se um herói estiver com as **6 joias** e tentar usá-las, precisa de um teste de **【AST + VON】 ND 13**. Se passar, cai a **0 PV**. Escolhendo o sacrifício, realiza o estalo com um desejo livre (apagar Thanos, ressuscitar a vila etc.) e **morre**.
-  - Se um herói cair a **0 PV** e escolher se sacrificar, faz um ataque suicida ao Thanos, toma as 6 joias e pode fazer o estalo.
+  - Se um herói cair a **0 PV** *(ou já estiver com as **6 joias** e escolher o sacrifício)* e cumprir as **condições de Sacrifício do livro**, ele **realiza o estalo, sem teste**. As joias vêm até a mão dele, o poder das pedras o leva a **0 PV**, o jogador narra o desejo (apagar Thanos, ressuscitar a vila etc.) e o personagem **morre** *(morte **definitiva** — avise a mesa e deixe a escolha com o jogador, sem pressionar)*.
+  - **Nota de Mesa:** Quando alguém escolher o Sacrifício, **pare tudo** — abaixe a música, pause o Machado e deixe o jogador ter o microfone inteiro para sua cena final.
 - **Condições de Vitória e Derrota:**
   - **Derrota (Relógio em 6/6):** Thanos faz o estalo; metade dos seres vivos vira pó. Ele usa imediatamente um **Ponto de Ultima** para fugir usando a **Joia do Espaço**, levando todas as joias e dizendo que finalmente verá o sol nascer sobre um universo agradecido.
   - **Vitória por Combate:** Se matarem Thanos, vencem — mas **se a vila tiver morrido**, um sacrifício ainda é necessário para usar as joias e ressuscitar todos. Se a população estiver **apenas presa**, apenas a **Realidade** ou o **Espaço** são usadas (sem sacrifício).
@@ -168,9 +183,9 @@ No início de cada rodada da **Cena 6**, o **Gatinho Machado** passeia pela pra�
 
 ## 📄 Roteiro de Cenas
 
-### Cena 1 — Preparações para o Festival
-- **Inimigos:** Nenhum (cena introdutória e social).
-- Os aventureiros estão na vila pacata se preparando para o Festival de Ano Novo, o show de "mágica de artifício" e o show do Roberto Carlos.
+### Cena 1 — Preparações para o Festival *(10 minutos)*
+- **Inimigos:** Nenhum (cena introdutória e social para criar vínculo com a vila).
+- Os aventureiros curtem os preparativos e interagem rapidamente com **Dona Cida** *(salpicão/lentilha grátis e simpatias)*, **Seu Geraldo & Bia** *(a netinha ansiosa pelos fogos e pelo autógrafo)*, **DJ Robson** *(teste de som e pão de alho)* e **Lili & Gatinho Machado** *(gravatinha dourada e carinho)* — assim, a **Cena 4B** realmente dói se o grupo atrasar.
 - Algumas horas antes da virada, percebem um silêncio estranho. Na praça, tudo está montado (barracas, palco, decoração), mas ninguém apareceu.
 
 ### Cena 2 — O Galpão da Prefeitura
@@ -179,6 +194,7 @@ No início de cada rodada da **Cena 6**, o **Gatinho Machado** passeia pela pra�
 - Tentar mover ou apagar os fogos falha e acelera os pavios (`relogio_pavio`).
 - O Burgomestre explica que economizou no técnico e que tudo vai explodir à **meia-noite real**.
 - Surge **Roberto Carlos** (terno branco, chapéu e anel dourado com pedra vermelha). Ele afirma conhecer um ritual que exige as cinco joias do Ano Novo (*Esperança, Transformação, Serenidade, Riqueza e Coragem*), encontradas em uma caverna próxima.
+- **Pistas Sutis (antes da escolha final):** O **Gatinho Machado** bufa e arrepia o pelo quando Roberto chega perto; o anel vermelho dá uma piscada/"falha" por um segundo; ou Roberto deixa escapar a palavra *"inevitável"* cedo demais.
 
 ### Cena 3 — A Caverna das Joias
 - **Entrada:**
@@ -190,17 +206,17 @@ No início de cada rodada da **Cena 6**, o **Gatinho Machado** passeia pela pra�
   - Sem monstros. Joias se afastam ao tentar pegá-las.
   - Puzzle das **Torres de Hanói** (3 torres, 3 discos). Regra violada reseta as torres.
 - **Sala 3 — Coragem (Alma / Laranja):**
-  - **Deive Leonardo** recebe o grupo chamando todos de *"meus lindos e minhas lindas"* e explica, em tom dramático e emocionante, que cada aventureiro precisa sacrificar o que mais ama para liberar a joia.
+  - **Deive Leonardo** recebe o grupo chamando todos de *"meus lindos e minhas lindas"* e explica, em tom dramático e emocionante, que cada aventureiro precisa **riscar um Vínculo da ficha** para liberar a joia *(ele volta restaurado se vencerem)*.
 
 ### Cena 4A — Retorno à Vila: População Viva *(antes da meia-noite)*
 - Roberto espera pelo grupo e pede as joias para realizar o ritual.
-- **Se entregarem:** Ele engasta as joias nos anéis e na corrente dourada, dá um estalo que apaga os pavios e remove as caixas. Todas as joias brilham, mas a **vermelha brilha mais intensamente** (teste de **【AST + VON】** para perceber). → **Ir para Cena 5A**.
+- **Se entregarem:** Ele engasta as joias nos anéis e na corrente dourada, dá um estalo que apaga os pavios e remove as caixas. **Esse estalo descarrega temporariamente as joias** *(explicando por que o estalo do universo exige a recarga de 6 segmentos)*. Todas brilham, mas a **vermelha brilha mais intensamente** (teste de **【AST + VON】** para perceber). → **Ir para Cena 5A**.
 - **Se não entregarem:** → **Ir para Cena 5B**.
 
 ### Cena 4B — Retorno à Vila: População Morta *(após a meia-noite)*
 - Os fogos explodiram e toda a população morreu. Roberto está com a roupa suja de fuligem e chorando.
 - Ele diz conhecer outro ritual com as joias capaz de trazer todos de volta.
-- **Se entregarem:** Engasta as joias na mesma orientação, dá um estalo e todos voltam à vida. → **Ir para Cena 5A**.
+- **Se entregarem:** Engasta as joias na mesma orientação, dá um estalo e todos voltam à vida *(descarregando temporariamente as joias)*. → **Ir para Cena 5A**.
 - **Se não entregarem:** As mortes permanecem reais e definitivas. → **Ir para Cena 5B**.
 
 ### Cena 5A — Revelação A *(Grupo Entregou as Joias)*
@@ -213,17 +229,17 @@ No início de cada rodada da **Cena 6**, o **Gatinho Machado** passeia pela pra�
 - A população continua presa ou morta.
 - **Música:** **"Detalhes"** — em tom irônico e ameaçador, Roberto canta que *"não adianta nem tentar"* resistir ou esquecer, parabeniza a perspicácia do grupo, mas conclui que, ainda assim, **ele é inevitável**.
 - A joia vermelha brilha e ele revela ser **Thanos, o Titã Louco**.
-- O combate começa com **Thanos portando apenas a Joia da Realidade (vermelha)** e os **heróis com as outras 5** — e seu primeiro alvo é sempre a **Joia do Poder (roxa)**. → **Ir para Cena 6**.
+- O combate começa com **Thanos portando apenas a Joia da Realidade (vermelha)** e os **heróis com as outras 5** — e seu primeiro alvo é sempre a **Joia do Poder (roxa)**. **Atenção:** se o povo ainda estiver preso, **o galpão explode à meia-noite no meio da luta!** → **Ir para Cena 6**.
 
 ### Cena 6 — A Batalha Final
 - **Inimigos:** **1 Thanos, o Titã Louco** *(Vilão/Campeão escalado para o grupo)*.
 - **Objetivo (Revelação A):** Evitar o estalo (Relógio de 6 segmentos) e roubar/derrotar Thanos.
 - **Objetivo (Revelação B):** Impedir que Thanos roube as outras 5 joias (começando pela **Joia do Poder**).
-- Aplicam-se todas as regras da tabela das joias, disputas em **【VIG + DES】**, consequências de 15 PM e opções de sacrifício.
+- Aplicam-se todas as regras da tabela das joias, disputas em **【VIG + DES】**, custo **5 PM + consequência**, e opções de sacrifício.
 - **Ameaça/Caos Ambiental (*Fator Machado*):** No início de cada rodada, role **`1d6`** na tabela do **Gatinho Machado**.
 
 ### Cena 7 — Encerramento
-- Resolução conforme o desfecho do combate (show de fogos com a desintegração de Thanos no estalo, destino da vila salva/ressuscitada/perdida, ou fuga de Thanos com Ponto de Ultima ao som de **"Além do Horizonte"** para ver o sol nascer sobre um universo agradecido).
+- Resolução conforme o desfecho do combate (show de fogos com a desintegração de Thanos no estalo, destino da vila salva/ressuscitada/perdida, restauração dos Vínculos sacrificados na Sala 3 em caso de vitória, ou fuga de Thanos com Ponto de Ultima ao som de **"Além do Horizonte"** para ver o sol nascer sobre um universo agradecido).
 
 ---
 
@@ -251,17 +267,17 @@ SORT nivel DESC
 | **Thanos virando Fogos de Artifício (Encerramento)** | ![[RPG/Fabula_Ultima/Ano_Novo_2026/assets/fireworks.jpeg\|400]] |
 
 ### 🎆 NPCs Principais
-| Personagem                              | Sprite                                                               |
-| :-------------------------------------- | :------------------------------------------------------------------- |
-| **Burgomestre Osvaldo**                 | ![[RPG/Fabula_Ultima/Ano_Novo_2026/assets/burgomestre.png\|250]]     |
-| **Roberto Carlos (1 Joia — Realidade)** | ![[RPG/Fabula_Ultima/Ano_Novo_2026/assets/Roberto_1_joia.png\|250]]  |
-| **Roberto Carlos (Todas as Joias)**     | ![[RPG/Fabula_Ultima/Ano_Novo_2026/assets/Roberto_5_joias.png\|250]] |
-| **Deive Leonardo (Sala 3 — Coragem)**   | ![[RPG/Fabula_Ultima/Ano_Novo_2026/assets/deive.jpeg\|250]]          |
-| **Dona Cida do Salpicão**               | ![[RPG/Fabula_Ultima/Ano_Novo_2026/assets/cida.png\|250]]            |
-| **Seu Geraldo & Bia**                   | ![[RPG/Fabula_Ultima/Ano_Novo_2026/assets/geraldo.png\|250]]         |
-| **Robson (DJ & Churrasqueiro)**         | ![[RPG/Fabula_Ultima/Ano_Novo_2026/assets/robson.png\|250]]          |
-| **Lili (Decoradora)**                   | ![[RPG/Fabula_Ultima/Ano_Novo_2026/assets/lilian.jpeg\|250]]         |
-| **Gatinho Machado**                     | ![[RPG/Fabula_Ultima/Natal_2026/Assets/Machado.jpeg\|250]]           |
+| Personagem | Sprite |
+| :--- | :--- |
+| **Burgomestre Osvaldo** | ![[RPG/Fabula_Ultima/Ano_Novo_2026/assets/burgomestre.png\|250]] |
+| **Roberto Carlos (1 Joia — Realidade)** | ![[RPG/Fabula_Ultima/Ano_Novo_2026/assets/Roberto_1_joia.png\|250]] |
+| **Roberto Carlos (Todas as Joias)** | ![[RPG/Fabula_Ultima/Ano_Novo_2026/assets/Roberto_5_joias.png\|250]] |
+| **Deive Leonardo (Sala 3 — Coragem)** | ![[RPG/Fabula_Ultima/Ano_Novo_2026/assets/deive.jpeg\|250]] |
+| **Dona Cida do Salpicão** | ![[RPG/Fabula_Ultima/Ano_Novo_2026/assets/cida.png\|250]] |
+| **Seu Geraldo & Bia** | ![[RPG/Fabula_Ultima/Ano_Novo_2026/assets/geraldo.png\|250]] |
+| **Robson (DJ & Churrasqueiro)** | ![[RPG/Fabula_Ultima/Ano_Novo_2026/assets/robson.png\|250]] |
+| **Lili (Decoradora)** | ![[RPG/Fabula_Ultima/Ano_Novo_2026/assets/lilian.jpeg\|250]] |
+| **Gatinho Machado** | ![[RPG/Fabula_Ultima/Natal_2026/Assets/Machado.jpeg\|250]] |
 
 ### ⚔️ Adversários & Chefes
 | Inimigo | Sprite |

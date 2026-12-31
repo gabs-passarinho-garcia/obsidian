@@ -44,10 +44,11 @@ Mais Defesa ×2, Resistência a Dano, Imunidade a Condições, Golpe Especial ×
 - Usar uma joia como ação gasta **1 turno**. Máximo de **1 ação de joia e 1 reação de joia por rodada**.
 - **Poder:** carrega no início da rodada e dispara depois · `(VIG + VON) + 1` · `RA + 5` em todos os PJs.
 - **Tempo:** use só a rerrolagem *(resetar a rodada come tempo real)*.
-- **Roubo:** teste oposto **VIG + DES**; Thanos ganha **+1 por joia**, máximo **+3**.
+- **Roubo:** teste oposto **VIG + DES**; Thanos ganha **+1 a cada 2 joias**, máximo **+3**.
 - **Ordem de prioridade ao roubar:** 1. Poder (Roxa) → 2. Espaço (Azul) → 3. Mente (Amarela) / Realidade (Vermelha) → 4. Tempo (Verde) e Alma (Laranja).
+- **Custo para os Heróis:** ao usar uma joia roubada, o herói **paga 5 PM *e* sofre a consequência** da tabela abaixo.
 
-| Joia (Ano Novo) | Cor | Verdadeira | Uso de Thanos (1 ação + 1 reação/rodada) | Uso dos Heróis (**15 PM**) | Consequência p/ o Herói |
+| Joia (Ano Novo) | Cor | Verdadeira | Uso de Thanos (1 ação + 1 reação/rodada) | Uso dos Heróis (**5 PM + Consequência**) | Consequência p/ o Herói |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | **— (Anel do Roberto)** | Vermelha | **Realidade** | **Reação:** Torna o ataque de um herói inofensivo | **Reação:** Torna o ataque de Thanos inofensivo | Afetado pela ilusão; perde o próximo turno |
 | **Transformação** | Roxa | **Poder** | **Ação:** Carrega no início da rodada e dispara depois · `(VIG + VON) + 1` · `RA + 5` em todos os PJs | **Ação:** Ataque devastador (acerto automático) | Perde **15 PV** |
